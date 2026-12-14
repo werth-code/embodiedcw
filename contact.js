@@ -1,6 +1,6 @@
 // Contact form: checks the answers, then emails the office through Web3Forms.
 (function () {
-  var KEY = "";
+  var KEY = "c15a6a2e-0a95-49e7-a464-243c797723fb";
   var form = document.getElementById('inquiry');
   if (!form) return;
   var sent = document.getElementById('sent');
